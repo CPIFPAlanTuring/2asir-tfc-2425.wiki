@@ -11,7 +11,7 @@ Seleccionar un Sistema Gestor de Bases de Datos apropiado (por ejemplo, PostgreS
 Instalación del SGBD:
 Configurar parámetros importantes del SGBD, configuraciones de red y ajustes de seguridad.
 
-### 2. Control de Datos:
+### 2. Control de datos:
 Creación de Usuarios y Roles:
 Detallar el proceso para crear usuarios y roles en el SGBD.
 Asignar permisos adecuados a cada usuario o rol.
@@ -22,32 +22,24 @@ Hacer uso de vistas en la base de datos.
 ### 3. Monitorización del SGBD:
 Configurar alertas para detectar situaciones anómalas, como el uso excesivo de recursos o tiempos de respuesta lentos.
 
-### 4. Optimización de Consultas:
+### 4. Optimización de consultas:
 Creación de índices para mejorar el rendimiento.
 
-### 5. Automatización con pg/plsql:
+### 5. Automatización con pg/plsql y triggers:
 Desarrollar funciones y procedimientos almacenados utilizando pg/plsql.
+Automatizar tareas mediante el uso de triggers
 
-Planificación de Tareas Automáticas:
-Configurar y programar tareas automáticas utilizando cron jobs, tareas programadas del sistema operativo o herramientas específicas del SGBD.
-
-### 6. Backup y Restauración:
+### 6. Backup y restauración:
 Configuración de Copias de Seguridad:
 Establecer un sistema de copias de seguridad regulares y consistentes de la base de datos.
 
 Procedimientos de Restauración:
 Establecer procesos para restaurar la base de datos desde un backup en caso de fallos.
 
-### 7. Replicación de Base de Datos:
-Configurar y activar la replicación en el sistema gestor de bases de datos seleccionado, asegurando un monitoreo constante, implementación de medidas de seguridad, documentación clara y pruebas regulares de recuperación.
 
 ### Consideraciones Adicionales:
-Seguridad del SGBD:
-Incluir medidas de seguridad adicionales, como la encriptación de datos, auditoría de eventos y configuración de cortafuegos.
-
 Escalabilidad:
 Considerar técnicas y estrategias para escalar el rendimiento del SGBD según sea necesario.
 
-Documentación y Reporting:
+Documentación:
 Documentación detallada de todas las configuraciones, procedimientos y eventos importantes en el SGBD.
-Establecer prácticas de generación de informes sobre el rendimiento y la utilización del SGBD.
