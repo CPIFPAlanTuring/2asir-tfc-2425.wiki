@@ -12,7 +12,7 @@ Instalación del SGBD:
 Configurar parámetros importantes del SGBD, configuraciones de red y ajustes de seguridad.
 
 ### 2. Control de datos:
-Creación de Usuarios y Roles:
+Creación de usuarios y roles:
 Detallar el proceso para crear usuarios y roles en el SGBD.
 Asignar permisos adecuados a cada usuario o rol.
 
@@ -25,17 +25,13 @@ Configurar alertas para detectar situaciones anómalas, como el uso excesivo de 
 ### 4. Optimización de consultas:
 Creación de índices para mejorar el rendimiento.
 
-### 5. Automatización con pg/plsql y triggers:
+### 5. Automatización con PL/pgSQL y triggers:
 Desarrollar funciones y procedimientos almacenados utilizando pg/plsql.
 Automatizar tareas mediante el uso de triggers
 
-### 6. Backup y restauración:
-Configuración de Copias de Seguridad:
+### 6. Backup:
+Configuración de copias de seguridad:
 Establecer un sistema de copias de seguridad regulares y consistentes de la base de datos.
-
-Procedimientos de Restauración:
-Establecer procesos para restaurar la base de datos desde un backup en caso de fallos.
-
 
 ### Consideraciones Adicionales:
 Escalabilidad:
