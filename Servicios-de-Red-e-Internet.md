@@ -1,7 +1,7 @@
 # Especificaciones para el Módulo de Servicios de Red e Internet
 **Docente:** Sergio Sánchez Martín 
 
-Con el propósito de realizar el proyecto integrado, se establece la obligatoriedad de **implementar el servicio de resolución de nombres (DNS) y de configuración automática y dinámica de parámetros de red (DHCP)**, y de manera opcional, valorándose de forma positiva, uno o varios de los siguientes servicios :
+Con el propósito de realizar el proyecto integrado, se establece la obligatoriedad de **implementar el servicio de resolución de nombres (DNS) y de configuración automática y dinámica de parámetros de red (DHCP)**, y de manera opcional, valorándose de forma positiva, uno o varios de los siguientes servicios:
 
 * Servicio web.
 * Servicio de transferencia de ficheros.
