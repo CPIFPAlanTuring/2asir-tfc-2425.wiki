@@ -15,6 +15,8 @@ Se valorará:
 
 Deseable:
 - La utilización de paquetes no vistos en clase que potencien la funcionalidad de Python.
+- Realización de pruebas (manuales o automáticas), aportando evidencias de los resultados obtenidos.
 
 ## Tecnologías utilizadas
-* Python
+* Python 3
+* Visual Studio Code
